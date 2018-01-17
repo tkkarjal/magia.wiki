@@ -1,0 +1,1 @@
+MAGIA analysis begins by retrieving your data from the hospital PACS. We use standard file and folder format for all the analyses. 
