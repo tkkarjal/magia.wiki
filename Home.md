@@ -4,4 +4,6 @@ MAGIA is a compilation of tools used for automated analysis, storage and metadat
 
 This guide is intended for MAGIA users, and contains basic information regarding getting MAGIA up and running, and analyzing data with MAGIA. 
 
+
+
 Tomi Karjalainen from Turku PET Centre is the primary developer of MAGIA. 
