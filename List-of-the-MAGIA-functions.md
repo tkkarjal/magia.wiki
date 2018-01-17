@@ -1,0 +1,1 @@
+This is a short list of the MAGIA functions and their basic usage
