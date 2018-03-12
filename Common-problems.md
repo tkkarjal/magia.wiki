@@ -6,4 +6,4 @@ In Turku PET Centre, **by far the most common error source has been that the met
 
 ***
 
-**Missing MRI** It is quite common that when trying to MAGIA a study an error results because even if the PET data are properly stored and AIVO correctly specifies the corresponding MRI code, the MR image files themselves are still missing. In these cases, if you want to analyze the PET study without MRI, you should `aivo_set_info(image_id,'use_mri',0)`. If you know where the MRI are, you should copy them under Neurotiede/aivo/MRI.
+**Missing MRI** It is quite common that when trying to MAGIA a study an error results because even if the PET data are properly stored and AIVO correctly specifies the corresponding MRI code, the MR image files themselves are still missing. If you know where the MRI are, you should copy them under Neurotiede/aivo/MRI and then try again. Otherwise, if you want to analyze the PET study without MRI, you should `aivo_set_info(image_id,'use_mri',0)`.
