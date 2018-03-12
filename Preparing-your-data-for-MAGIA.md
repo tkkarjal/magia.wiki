@@ -15,7 +15,7 @@ Each study folder must be stored under the main PET data directory, which in Tur
 
 MAGIA processing will be done in these folders, after which the results are stored under your main archive directory. In Turku PET Centre, the main archive directory is on S-disk's Neurotiede/aivo/archive. After archiving, only the raw data are stored in the main PET data directory.
 
-In Turku PET Centre, the study id is equal to the (lowercase) AC number of the study for new studies. For older studies who that may or may not have an AC number, the (lowercase) study code (e.g. ua4563) is used instead. Note that leading zeros are trimmed from the study code. For example, a study code a00214 should be written as a214.
+In Turku PET Centre, the study id is equal to the (lowercase) AC number of the study for new studies. For older studies that may or may not have an AC number, the (lowercase) study code (e.g. ua4563) is used instead. Note that leading zeros are trimmed from the study code. For example, a study code a00214 should be written as a214.
 
 ## MRI
 
