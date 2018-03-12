@@ -19,6 +19,12 @@ In Turku PET Centre, the study id is equal to the (lowercase) AC number of the s
 
 ## MRI
 
-The MRI data (T1-weighted images) are stored under a different folder. This is because often the same individual has been scanned with PET several times, and the same MRI can be used in all of these studies.
+The MRI data (T1-weighted images) are stored under a different folder. This is because often the same individual has been scanned with PET several times, and the same MRI can be used in all of these studies. **The MRI data must be stored in dcm format.**
 
-The MRIs also need their own study codes. However, it does not matter if the MRI and PET study codes overlap because they are stored under different folders. The important thing is that you can link the MRI and PET images easily.
+The MRIs also need their own study codes. However, it does not matter if the MRI and PET study codes overlap because they are stored under different folders. The important thing is that you can link the MRI and PET images easily. The MRI-specific folders must contain a subfolder T1, under which the dicoms must be copied.
+
+In Turku PET Centre, the MRIs are stored under S-disk's Neurotiede/aivo/MRI. Lowercase AC numbers are used as MRI IDs.
+
+Example:
+
+Neurotiede/aivo/MRI/1894894/T1
