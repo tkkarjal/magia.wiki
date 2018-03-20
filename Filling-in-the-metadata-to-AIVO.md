@@ -18,3 +18,19 @@ Examples:
 * 60 90
 
 **use_mri:** Binary variable determining whether individual ROIs are generated using FreeSurfer, and whether normalization is done with the help of MRI.
+
+**mri_code:** The MRI ID corresponding the PET scan. The same MRI ID should exist in the table aivo.mri.
+
+**plasma:** Binary variable determining whether processed plasma input is available (1) or not (0).
+
+**rc:** Binary variable determining whether voxels with obvious nonspecific binding are excluded (1) or not (0) from ROIs. Only applies to reference region studies as nonspecific binding is impossible to quantify without a reference region.
+
+**dyn:** Binary variable determining whether the study is dynamic (1) or static (0).
+
+**dc:** Binary variable describing whether the data have already been decay-corrected to injection time (1) or not (0).
+
+**fwhm:** The width of the Gaussian kernel that will smooth the parametric images, expressed in full width at half maximum.
+
+**weight:** Weight of the subject in kilograms.
+
+**dose:** Injected dose in MBq.
