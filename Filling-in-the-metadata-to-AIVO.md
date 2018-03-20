@@ -12,6 +12,8 @@ Examples:
 * [11c]raclopride
 * [18f]dopa
 
+***
+
 **frames:** The frames must be specified because otherwise the kinetics are impossible to model. The start and end times of the frames are given, with respect to injection time.
 
 Examples:
