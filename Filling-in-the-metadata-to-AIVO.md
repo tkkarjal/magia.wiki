@@ -2,6 +2,8 @@ At Turku PET Centre the MAGIA pipeline is dependent on the AIVO database for met
 
 MAGIA needs the following fields as input: tracer, frames, use_mri, mri_code, plasma, rc, dyn, dc, fwhm, weight, and dose. **Please use only lowercase letters.**
 
+***
+
 **tracer:** The tracer must be specified because the processing is dependent on the tracer.
 
 Examples:
